@@ -1,0 +1,17 @@
+{
+  "name": "free-ai-worksheet-pack",
+  "version": "1.0.0",
+  "description": "Free AI worksheet pack: fillable, printable AI worksheets for beginners. Published by Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dylanasdale/free-ai-worksheet-pack.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
